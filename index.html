@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FPSforge — максимум FPS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+        body {
+            background: #0a0c0f;
+            color: #e0e0e0;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            padding: 2rem 1.5rem;
+        }
+        .hero {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #4a90e2, #9b59b6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            color: #b0b0b0;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        .feature-card {
+            background: #15181e;
+            border-radius: 16px;
+            padding: 1.8rem 1.2rem;
+            border-bottom: 3px solid #4a90e2;
+            transition: transform 0.2s;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            background: #1e222a;
+        }
+        .feature-emoji {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .feature-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            color: white;
+        }
+        .feature-card p {
+            color: #a0a0a0;
+            font-size: 1rem;
+        }
+        .description {
+            background: #15181e;
+            border-radius: 24px;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            border-left: 6px solid #4a90e2;
+        }
+        .description p {
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+            color: #ccc;
+        }
+        .description p:last-child {
+            margin-bottom: 0;
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #4a90e2, #9b59b6);
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 600;
+            padding: 1rem 2.8rem;
+            border-radius: 60px;
+            text-decoration: none;
+            box-shadow: 0 10px 25px rgba(74, 144, 226, 0.4);
+            transition: 0.2s;
+            border: 1px solid rgba(255,255,255,0.1);
+            cursor: pointer;
+        }
+        .download-btn:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 30px rgba(74, 144, 226, 0.6);
+        }
+        .download-hint {
+            margin-top: 1rem;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        .hero .download-btn {
+            margin-top: 1rem;
+        }
+        .download-area {
+            text-align: center;
+            margin: 3rem 0 2rem;
+        }
+        .footer {
+            margin-top: 4rem;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #222;
+            padding-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>Максимальная производительность Windows и игр — в один клик</h1>
+            <p>Наша программа — это мощный инструмент для оптимизации системы, который помогает раскрыть весь потенциал вашего компьютера.</p>
+            <!-- КНОПКА ВВЕРХУ -->
+            <a href="FPSforge.exe" class="download-btn" download>⬇ Скачать .exe</a>
+            <div class="download-hint">Файл FPSforge.exe (2.5 МБ) в той же папке</div>
+        </div>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-emoji">⚡</div>
+                <h3>Больше FPS в играх</h3>
+                <p>Автоматическая настройка системы для максимальной частоты кадров.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-emoji">🧹</div>
+                <h3>Чистая и быстрая система</h3>
+                <p>Очистка от мусора, временных файлов и лишних процессов.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-emoji">🚀</div>
+                <h3>Ускоренная загрузка Windows</h3>
+                <p>Оптимизация автозагрузки и служб для быстрого старта.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-emoji">🎮</div>
+                <h3>Минимальные задержки</h3>
+                <p>Снижение инпут-лага и стабильный игровой процесс.</p>
+            </div>
+        </div>
+
+        <div class="description">
+            <p>Она автоматически находит и отключает лишние процессы, очищает систему от мусора, настраивает Windows для максимальной производительности и снижает задержки в играх.</p>
+            <p>С помощью умных алгоритмов оптимизации вы получите:</p>
+            <p style="margin-left: 1.5rem;">⚡ больше FPS в играх<br>🧹 чистую и быструю систему<br>🚀 ускоренную загрузку Windows<br>🎮 минимальные задержки и стабильный игровой процесс</p>
+            <p>Программа подходит как для обычных пользователей, так и для геймеров, которые хотят получить максимум от своего ПК без сложных настроек.</p>
+            <p style="font-weight: 500; color: #4a90e2; margin-top: 1.5rem;">Ускорь свой компьютер и играй без лагов уже сегодня.</p>
+        </div>
+
+        <!-- КНОПКА ВНИЗУ -->
+        <div class="download-area">
+            <a href="FPSforge.exe" class="download-btn" download>⬇ Скачать .exe</a>
+            <div class="download-hint">
+                Файл FPSforge.exe (2.5 МБ) находится в той же папке. Версия 1.0
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2025 · FPSforge — оптимизатор для Windows · все права защищены
+        </div>
+    </div>
+</body>
+</html>
